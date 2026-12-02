@@ -1,3 +1,1 @@
-- 👋 Hi, I’m @erayakpinar
-- 👀 I’m interested in Cybersecurity and software programming.
-- 🌱 I’m currently learning C | C# | Java | Python | Cybersecurity.
+
